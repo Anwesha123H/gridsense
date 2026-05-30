@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Database and logs
+logs/
+
+# Trained model files
+backend/model_files/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VSCode
+.vscode/
